@@ -1,5 +1,3 @@
-# All of Fabric 1.14.4-4.0.0-alpha details
-
 ### **Loader**
 Minecraft 1.14.4
 [Fabric Loader 0.4.8+build.159](https://fabricmc.net)
